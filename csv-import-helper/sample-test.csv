@@ -1,0 +1,5 @@
+Title,Handle,Body (HTML),Vendor,Type,Tags,Published,Option1 Name,Option1 Value,Variant SKU,Variant Price
+"Test Product",test-product,"<p>This is a test</p>",MyVendor,Physical,test,TRUE,Size,Small,TEST-001,29.99
+Product with "Curly Quotes",curly-quotes-test,"<p>Description</p>",MyVendor,Physical,test,TRUE,Size,Medium,TEST 002,39.99
+,missing-title-handle,"<p>Missing title</p>",MyVendor,Physical,test,TRUE,Size,Large,TEST-003,49.99
+"Handle Too Long Test Product With A Very Very Very Very Very Very Very Very Very Very Very Very Very Very Very Very Very Very Very Very Very Very Very Very Very Very Very Very Very Very Very Very Very Very Very Very Very Very Very Very Very Very Very Very Very Very Very Very Long Name",this-handle-is-way-too-long-and-will-exceed-the-255-character-limit-for-shopify-handles-which-should-trigger-an-error-in-our-validation-system-this-handle-is-way-too-long-and-will-exceed-the-255-character-limit-for-shopify-handles-which-should-trigger-an-error,"<p>Test</p>",MyVendor,Physical,test,TRUE,Size,XL,TEST-004,59.99
