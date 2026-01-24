@@ -44,3 +44,7 @@ yarn-error.log*
 *.njsproj
 *.sln
 *.sw?
+
+# Standalone app repositories
+shopify-csv-import-helper/
+csv-import-helper/
